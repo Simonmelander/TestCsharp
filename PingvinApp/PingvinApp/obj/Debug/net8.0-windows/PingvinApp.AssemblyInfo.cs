@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PingvinApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60b359e2ba03eac6b7fdb66bb41a2119bb32efd5")]
 [assembly: System.Reflection.AssemblyProductAttribute("PingvinApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PingvinApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
